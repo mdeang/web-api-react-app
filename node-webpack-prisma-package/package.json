@@ -1,0 +1,12 @@
+{
+  "name": "site-performance",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm --prefix api run dev\" \"npm --prefix web run dev\"",
+    "build": "npm --prefix web run build",
+    "start": "npm --prefix api run start"
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
